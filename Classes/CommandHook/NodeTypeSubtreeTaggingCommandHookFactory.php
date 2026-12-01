@@ -13,7 +13,7 @@ use Psr\Log\LoggerInterface;
 
 class NodeTypeSubtreeTaggingCommandHookFactory implements CommandHookFactoryInterface
 {
-    #[Flow\Inject(name: 'Neos.Flow:SystemLogger')]
+    #[Flow\Inject(name: 'Neos.Flow:SystemLogger', lazy: false)]
     protected LoggerInterface $logger;
 
     public function build(CommandHooksFactoryDependencies $dependencies): CommandHookInterface
