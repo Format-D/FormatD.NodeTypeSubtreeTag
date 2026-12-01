@@ -26,7 +26,7 @@ class SubtreeTagCommandController extends CommandController
     #[Flow\Inject]
     protected SecurityContext $securityContext;
 
-    #[Flow\Inject(name: 'Neos.Flow:SystemLogger')]
+    #[Flow\Inject(name: 'Neos.Flow:SystemLogger', lazy: false)]
     protected LoggerInterface $logger;
 
     /**
